@@ -1,0 +1,14 @@
+{
+  "unlocked": 3,
+  "player_name": "NINJA",
+  "unlocked_skills": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "show_camera": true,
+  "sensitivity": 1,
+  "music": 2,
+  "sfx": 2
+}
